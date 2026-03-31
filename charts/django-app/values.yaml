@@ -1,0 +1,13 @@
+replicaCount: 1
+
+image:
+  repository: "REPLACE_ME_ECR_REPOSITORY_URL"
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8000
+
+env:
+  DJANGO_DEBUG: "false"
